@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://www.kernel.org/
 DEPENDENCIES
-        @ProgrammingTools-Main:Gcc>=0.0.0(Pass1)
+    @ProgrammingTools-Main:Gcc>=0.0.0(Pass1)

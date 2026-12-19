@@ -11,4 +11,4 @@ DESCRIPTION
 WEBSITE
     https://git.kernel.org/pub/scm/linux/kernel/git/pcmoore/selinux.git
 DEPENDENCIES
-        @ProgrammingTools-Main:Gcc>=0.0.0(Pass1)
+    @ProgrammingTools-Main:Gcc>=0.0.0(Pass1)

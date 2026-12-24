@@ -1,0 +1,8 @@
+MULTIPLEVERSIONS
+    Full
+VERSIONS
+    name: Main
+    releases:
+        5.4.0
+        6.9.0
+        6.17.7

@@ -15,7 +15,5 @@ COMPONENTS
     localVersion: -selinux
 PROVIDES
     name: Linux-Api-Headers
-MULTIPLEVERSIONS
-    full
 STRIPPING
     enabled: false

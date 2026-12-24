@@ -14,7 +14,5 @@ COMPONENTS
     name: Kernel
 PROVIDES
     name: Linux-Api-Headers
-MULTIPLEVERSIONS
-    full
 STRIPPING
     enabled: false

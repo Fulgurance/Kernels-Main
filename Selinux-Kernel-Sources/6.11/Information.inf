@@ -1,7 +1,7 @@
 NAME
     Selinux-Kernel-Sources
 VERSION
-    6.17.0
+    6.11
 ARCHITECTURES
     x86_64
 DESCRIPTION

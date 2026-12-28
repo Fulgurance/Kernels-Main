@@ -12,7 +12,9 @@ DEPENDENCIES
     @ProgrammingTools-Main:Gcc(Pass1)
 BUILDDEPENDENCIES
     @Shells-Main:Bash
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Make
 COMPONENTS
     name: Kernel

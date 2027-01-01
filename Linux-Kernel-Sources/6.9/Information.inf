@@ -16,6 +16,7 @@ BUILDDEPENDENCIES
     @ProgrammingTools-Main:Make
 COMPONENTS
     name: Kernel
+    embedConfig: true
 PROVIDES
     name: Linux-Api-Headers
 STRIPPING

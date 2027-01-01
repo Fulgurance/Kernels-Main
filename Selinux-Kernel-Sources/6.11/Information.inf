@@ -16,6 +16,7 @@ BUILDDEPENDENCIES
     @ProgrammingTools-Main:Make
 COMPONENTS
     name: Kernel
+    embedConfig: true
     localVersion: -selinux
 PROVIDES
     name: Linux-Api-Headers
